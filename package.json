@@ -1,6 +1,6 @@
 {
   "name": "steamidler",
-  "version": "1.0.7",
+  "version": "1.1.1",
   "description": "Steam Idler is a very light idling script, for boosting playtime, without using computer resources.",
   "main": "src/index.js",
   "scripts": {
